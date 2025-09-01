@@ -37,6 +37,7 @@
             cmbCantidad = new ComboBox();
             btnRegistrar = new Button();
             textBox1 = new TextBox();
+            btnCancelar = new Button();
             SuspendLayout();
             // 
             // lblFecha
@@ -81,6 +82,7 @@
             // 
             // dtpFecha
             // 
+            dtpFecha.Format = DateTimePickerFormat.Short;
             dtpFecha.Location = new Point(375, 105);
             dtpFecha.Name = "dtpFecha";
             dtpFecha.Size = new Size(200, 23);
@@ -119,11 +121,21 @@
             textBox1.Size = new Size(200, 23);
             textBox1.TabIndex = 8;
             // 
+            // btnCancelar
+            // 
+            btnCancelar.Location = new Point(419, 297);
+            btnCancelar.Name = "btnCancelar";
+            btnCancelar.Size = new Size(75, 23);
+            btnCancelar.TabIndex = 9;
+            btnCancelar.Text = "Cancelar";
+            btnCancelar.UseVisualStyleBackColor = true;
+            // 
             // frmRegistro
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(btnCancelar);
             Controls.Add(textBox1);
             Controls.Add(btnRegistrar);
             Controls.Add(cmbCantidad);
@@ -150,5 +162,6 @@
         private ComboBox cmbCantidad;
         private Button btnRegistrar;
         private TextBox textBox1;
+        private Button btnCancelar;
     }
 }
