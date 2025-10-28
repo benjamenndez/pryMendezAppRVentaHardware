@@ -9,30 +9,21 @@ namespace pryMendezAppRVentaHardware
 
         private void btnRegistrar_Click(object sender, EventArgs e)
         {
-
+            MessageBox.Show("Producto Registrado");
         }
 
-        private void nudCantidad_ValueChanged(object sender, EventArgs e)
-        {
-            if (nudCantidad.Value > 0)
-            {
-                mtbPrecioUnitario.Enabled = true;
-            }
-            else
-            {
-                mtbPrecioUnitario.Enabled = false;
-            }
-        }
+       
+        
 
         private void cmbProducto_TextChanged(object sender, EventArgs e)
         {
             if (cmbProducto.Text != "")
             {
-                cmbProducto.Enabled = true;
+                nudCantidad1.Enabled = true;
             }
             else
             {
-                cmbProducto.Enabled = false;
+                nudCantidad1.Enabled = false;
             }
 
         }
@@ -62,6 +53,23 @@ namespace pryMendezAppRVentaHardware
             mtbPrecioUnitario.Text = "";
 
             cmbProducto.SelectedIndex = -1;
+        }
+
+        private void frmRegistro_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void nudCantidad1_ValueChanged(object sender, EventArgs e)
+        {
+            if (nudCantidad1.Value > 0)
+            {
+                mtbPrecioUnitario.Enabled = true;
+            }
+            else
+            {
+                mtbPrecioUnitario.Enabled = false;
+            }
         }
     }
 }
